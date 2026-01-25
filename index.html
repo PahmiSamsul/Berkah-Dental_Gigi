@@ -6,192 +6,382 @@
     <title>BERKAH DENTAL | Praktek Perawat Gigi</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+        /* ===== PAGE TRANSITION ===== */
+.page-transition {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #5f2c82, #49a09d);
+    z-index: 99999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .5s ease;
+}
 
-        body {
-            background: linear-gradient(135deg, #5f2c82, #49a09d);
-            color: #fff;
-        }
+.page-transition.active {
+    opacity: 1;
+}
 
-        header {
-            padding: 30px 80px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+/* animasi masuk halaman */
+body.page-enter {
+    animation: pageEnter .6s ease forwards;
+}
 
-        header h1 {
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: scale(1.03);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
 
-        nav a {
-            margin-left: 25px;
-            text-decoration: none;
-            color: #fff;
-            font-weight: 500;
-            transition: 0.3s;
-        }
+body {
+    background: linear-gradient(135deg, #5f2c82, #49a09d);
+    color: #fff;
+}
 
-        nav a:hover {
-            color: #dcd6f7;
-        }
-
-        .hero {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            padding: 80px;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .hero-text h2 {
-            font-size: 42px;
-            font-weight: 700;
-            margin-bottom: 15px;
-        }
-
-        .hero-text p {
-            font-size: 16px;
-            line-height: 1.8;
-            margin-bottom: 25px;
-            color: #eaeaff;
-        }
-
-        .hero-text span {
-            font-weight: 600;
-            color: #ffd6ff;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background: linear-gradient(135deg, #8e2de2, #4a00e0);
-            color: #fff;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-        }
-
-        .hero-img img {
-            width: 100%;
-            border-radius: 25px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.35);
-        }
-
-        section {
-            padding: 80px;
-            background: #ffffff;
-            color: #333;
-        }
-
-        section h3 {
-            text-align: center;
-            font-size: 32px;
-            margin-bottom: 50px;
-            color: #5f2c82;
-        }
-
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-
-       .card {
-    background: linear-gradient(135deg, #f3f0ff, #eef7ff);
-    padding: 30px;
-    border-radius: 20px;
-    text-align: center;
-    transition: 0.3s;
-
+/* HEADER */
+header {
+    padding: 20px 50px;
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+}
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    position: relative; /* penting */
+}
+
+.logo {
+    position: absolute;
+    top: 10px;
+    right: 100px;
+    width: 100px;       /* ukuran logo */
+    height: auto;
+left: 1160px;   /* agak ke kanan */
+}
+
+
+header h1 {
+    font-size: 40px;
+    font-weight: 800;
+    padding: -40px;
+    margin-left: 400px;
+    line-height: 1;
+
+}
+header .title span {
+    display: block;     /* wajib */
+    margin-left: 20px;  /* geser ke dalam */
+}
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 60px;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #eaeaff;
+}
+
+.hero-text span {
+    color: #ffd6ff;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 26px;
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* SECTION */
+section {
+    padding: 65px;
+    background: #fff;
+    color: #333;
+}
+
+section h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #5f2c82;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: linear-gradient(135deg, #f3f0ff, #eef7ff);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
     height: 100%;
 }
 
+.card img {
+    width: 70px;
+    margin-bottom: 15px;
+}
 
-        .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
-        }
+.card h4 {
+    font-size: 17px;
+    color: #4a00e0;
+    margin-bottom: 10px;
+}
 
-        .card img {
-            width: 80px;
-            margin-bottom: 20px;
-        }
-
-        .card h4 {
-            font-size: 20px;
-            margin-bottom: 10px;
-            color: #4a00e0;
-        }
-
-        .location-card {
+/* LOCATION */
+.location-card {
     background: linear-gradient(135deg, #ffffff, #f3f0ff);
     border-radius: 20px;
-    padding: 40px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
 }
 
 .location-info p {
-    font-size: 16px;
-    margin-bottom: 12px;
+    font-size: 15px;
+    margin-bottom: 10px;
 }
 
 .map-box {
     width: 100%;
-    height: 300px;
+    height: 280px;
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #4a00e0, #5f2c82);
+    padding: 28px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ================================================= */
+/* ================= RESPONSIVE HP ================= */
+/* ================================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+    .logo {
+    top: 15px;
+    right: 15px;
+    width: 45px;
 }
 
 
-        footer {
-            background: linear-gradient(135deg, #4a00e0, #5f2c82);
-            color: #fff;
-            text-align: center;
-            padding: 30px;
-        }
+    header h1 {
+        font-size: 22px;
+        text-align: center;
+    }
 
-        footer p {
-            font-size: 14px;
-        }
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 18px;
+        text-align: center;
+    }
 
-        @media (max-width: 900px) {
-            .hero {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
+    .hero-text h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
 
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-        }
-    </style>
+    .hero-text p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-img img {
+        margin-top: 15px;
+    }
+
+    section {
+        padding: 40px 18px;
+    }
+
+    section h3 {
+        font-size: 23px;
+        margin-bottom: 30px;
+    }
+
+    .services {
+        gap: 18px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .card img {
+        width: 60px;
+    }
+
+    .card h4 {
+        font-size: 16px;
+    }
+
+    .card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .location-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .location-info p {
+        font-size: 14px;
+    }
+
+    .map-box {
+        height: 220px;
+    }
+
+    #kontak > div {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+        gap: 25px;
+    }
+
+    #kontak img {
+        width: 65% !important;
+        max-width: 200px;
+    }
+
+    #kontak h3 {
+        text-align: center !important;
+        font-size: 22px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}
+
+/* EXTRA HP KECIL (≤ 360px) */
+@media (max-width: 360px) {
+
+    .hero-text h2 {
+        font-size: 23px;
+    }
+
+    section h3 {
+        font-size: 21px;
+    }
+
+    .btn {
+        padding: 9px 22px;
+        font-size: 14px;
+    }
+}
+/* ===== FLOATING WHATSAPP BUTTON ===== */
+.wa-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 9999;
+    animation: waPulse 2s infinite;
+    transition: transform .3s ease;
+}
+
+.wa-float:hover {
+    transform: scale(1.1);
+}
+
+.wa-float img {
+    width: 34px;
+}
+
+/* Animasi scroll muncul */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all .8s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes waPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+</style>
+
 </head>
 <body>
+<div class="page-transition"></div>
 
 <header>
-    <h1>BERKAH DENTAL</h1>
-   
+  <h1>BERKAH DENTAL</h1>
 </header>
-
+<br>
 <div class="hero">
     <div class="hero-text">
         <h2>Praktek Mandiri Terapis<br><span> Gigi & Mulut </span></h2>
@@ -201,7 +391,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
         </p>
     </div>
     <div class="hero-img">
-        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" alt="Dental Clinic">
+        <img src="z.png" alt="Dental Clinic">
     </div>
 </div>
 <section id="layanan">
@@ -210,6 +400,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
 
         <a href="karang_gigi.html" style="text-decoration:none;color:inherit;">
             <div class="card">
+                <P> <b>Klik Di Sini</b></P> <br>
                 <img src="https://cdn-icons-png.flaticon.com/512/3209/3209073.png" alt="Scaling">
                 <h4>Pembersihan Karang Gigi (Scaling)</h4>
                 <p>Pembersihan karang gigi untuk menjaga kesehatan gigi dan gusi serta mencegah peradangan.</p>
@@ -218,6 +409,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
 
         <a href="pencabutan_anak.html" style="text-decoration:none;color:inherit;">
             <div class="card">
+                <P> <b>Klik Di Sini</b></P> <br>
                 <img src="https://cdn-icons-png.flaticon.com/512/2491/2491901.png" alt="Gigi Anak">
                 <h4>Pencabutan Gigi Susu / Anak</h4>
                 <p>Pelayanan pencabutan gigi susu pada anak dengan metode yang aman dan nyaman.</p>
@@ -226,6 +418,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
 
         <a href="pencabutan_gigi.html" style="text-decoration:none;color:inherit;">
             <div class="card">
+                <P> <b>Klik Di Sini</b></P> <br>
                 <img src="https://cdn-icons-png.flaticon.com/512/3461/3461914.png" alt="Pencabutan Permanen">
                 <h4>Pencabutan Gigi Permanen (Kasus TTT)</h4>
                 <p>Pencabutan gigi permanen pada kasus tertentu sesuai indikasi dan standar pelayanan.</p>
@@ -234,6 +427,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
         
         <a href="tambal_gigi.html" style="text-decoration:none;color:inherit;">
         <div class="card">
+            <P> <b>Klik Di Sini</b></P> <br>
             <img src="https://cdn-icons-png.flaticon.com/512/3105/3105807.png" alt="Tambal Gigi">
             <h4>Tambal Gigi (Kasus TTT)</h4>
             <p>Perawatan tambal gigi pada kasus tertentu untuk mengembalikan fungsi gigi.</p>
@@ -242,6 +436,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
 
         <a href="edukasi.html" style="text-decoration:none;color:inherit;">
         <div class="card">
+            <P> <b>Klik Di Sini</b></P> <br>
             <img src="https://cdn-icons-png.flaticon.com/512/2785/2785482.png" alt="Edukasi">
             <h4>Pemeriksaan & Edukasi</h4>
             <p>Pemeriksaan kesehatan gigi dan mulut disertai edukasi perawatan gigi yang benar.</p>
@@ -310,7 +505,7 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
         <!-- Gambar -->
         <div style="text-align:center;">
             <img 
-                src="image.png" 
+                src="zz.png" 
                 alt="Dental Care"
                 style="
                     width:70%;
@@ -327,11 +522,19 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
             <h3 style="text-align:left;color:#4a00e0;">Kontak & Informasi</h3>
             <p><strong>BERKAH DENTAL</strong></p>
             <p>Perawat Gigi: Muhammad Irsal, S.Tr.Kes</p>
-            <p>📍 Desa        : <em>Padang Sappa</em></p>
+            <p>📅 Hari Praktek: <em>Senin – Sabtu</em></p>
+            <p>📍 Alamat        : <em>Padang Sappa</em></p>
             <p>⏰ Jam Praktek : <em>10.00 - 20.00 WITA</em></p>
             <p>📞 WhatsApp    : <em>0852-4280-5547</em></p>
         </div>
     </div>
+    <a 
+    href="https://wa.me/6285242805547?text=Halo%20Berkah%20Dental,%20saya%20ingin%20konsultasi"
+    target="_blank"
+    class="wa-float"
+    aria-label="Chat WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
 </section>
 
 
@@ -340,6 +543,194 @@ Pelayanan ditangani secara langsung oleh terapis gigi dan mulut yang berpengalam
     <p>Perawat Gigi: Muhammad Irsal, S.Tr.Kes</p>
     <p>&copy; 2026 BERKAH DENTAL. All Rights Reserved.</p>
 </footer>
+<!-- Floating Chat WhatsApp -->
+
+<script>
+// ===============================
+// PAGE TRANSITION ON LINK CLICK
+// ===============================
+const transition = document.querySelector('.page-transition');
+const links = document.querySelectorAll('a[href]');
+
+document.body.classList.add('page-enter');
+
+links.forEach(link => {
+    const url = link.getAttribute('href');
+
+    // abaikan link eksternal & anchor
+    if (
+        url.startsWith('http') ||
+        url.startsWith('#') ||
+        link.hasAttribute('target')
+    ) return;
+
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        transition.classList.add('active');
+
+        setTimeout(() => {
+            window.location.href = url;
+        }, 450);
+    });
+});
+</script>
+
+<script>
+document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('mousedown', () => {
+        card.style.transform = 'scale(0.97)';
+    });
+    card.addEventListener('mouseup', () => {
+        card.style.transform = 'scale(1)';
+    });
+});
+</script>
+
+<script>
+// ===============================
+// SMOOTH REVEAL + STAGGER EFFECT
+// ===============================
+const animatedElements = document.querySelectorAll(
+  '.card, section, .hero-text, .hero-img, footer'
+);
+
+animatedElements.forEach(el => {
+  el.classList.add('reveal');
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('active');
+      }, index * 120); // stagger delay
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+animatedElements.forEach(el => observer.observe(el));
+
+
+// ===============================
+// CARD 3D HOVER EFFECT
+// ===============================
+document.querySelectorAll('.card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+
+    const rotateX = -(y - centerY) / 18;
+    const rotateY = (x - centerX) / 18;
+
+    card.style.transform = `
+      perspective(900px)
+      rotateX(${rotateX}deg)
+      rotateY(${rotateY}deg)
+      scale(1.05)
+    `;
+  });
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = `
+      perspective(900px)
+      rotateX(0deg)
+      rotateY(0deg)
+      scale(1)
+    `;
+  });
+});
+
+
+// ===============================
+// HERO PARALLAX SCROLL
+// ===============================
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  const heroImg = document.querySelector('.hero-img img');
+  const heroText = document.querySelector('.hero-text');
+
+  if (heroImg) {
+    heroImg.style.transform = `translateY(${scrolled * 0.12}px)`;
+  }
+  if (heroText) {
+    heroText.style.transform = `translateY(${scrolled * 0.08}px)`;
+  }
+});
+
+
+// ===============================
+// BUTTON RIPPLE EFFECT
+// ===============================
+document.querySelectorAll('.btn').forEach(btn => {
+  btn.addEventListener('click', function (e) {
+    const ripple = document.createElement('span');
+    ripple.style.position = 'absolute';
+    ripple.style.borderRadius = '50%';
+    ripple.style.background = 'rgba(255,255,255,0.5)';
+    ripple.style.width = ripple.style.height = '100px';
+    ripple.style.left = `${e.offsetX - 50}px`;
+    ripple.style.top = `${e.offsetY - 50}px`;
+    ripple.style.transform = 'scale(0)';
+    ripple.style.animation = 'ripple .6s linear';
+    ripple.style.pointerEvents = 'none';
+
+    this.style.position = 'relative';
+    this.appendChild(ripple);
+
+    setTimeout(() => ripple.remove(), 600);
+  });
+});
+
+
+// ===============================
+// AUTO FADE HEADER ON SCROLL
+// ===============================
+const header = document.querySelector('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) {
+    header.style.backdropFilter = 'blur(10px)';
+    header.style.background = 'rgba(0,0,0,0.2)';
+  } else {
+    header.style.backdropFilter = 'none';
+    header.style.background = 'transparent';
+  }
+});
+
+
+// ===============================
+// WA BUTTON MICRO SHAKE
+// ===============================
+const waBtn = document.querySelector('.wa-float');
+if (waBtn) {
+  setInterval(() => {
+    waBtn.animate([
+      { transform: 'translateX(0)' },
+      { transform: 'translateX(-3px)' },
+      { transform: 'translateX(3px)' },
+      { transform: 'translateX(0)' }
+    ], {
+      duration: 400,
+      iterations: 1
+    });
+  }, 6000);
+}
+</script>
+
+<style>
+@keyframes ripple {
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+</style>
+
 
 </body>
 </html>

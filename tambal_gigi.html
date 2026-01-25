@@ -8,6 +8,9 @@
 <!-- ICON -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <style>
 body{
     margin:0;
@@ -54,8 +57,8 @@ body{
 }
 .intro{
     font-size:18px;
-    line-height:1.8;
-    margin-bottom:40px;
+    line-height:1.9;
+    margin-bottom:45px;
 }
 
 /* INFO GRID */
@@ -63,7 +66,7 @@ body{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
-    margin-bottom:50px;
+    margin-bottom:60px;
 }
 .info-box{
     background:#f9f9f9;
@@ -83,29 +86,34 @@ body{
 }
 .info-box h3{
     margin-bottom:10px;
-    color:#333;
 }
 .info-box p{
     font-size:15px;
     line-height:1.6;
 }
 
-/* IMAGE SECTION */
+/* IMAGE + TEXT */
 .image-section{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:30px;
+    display:flex;
+    gap:40px;
     align-items:center;
-    margin-bottom:50px;
+    margin-bottom:60px;
 }
 .image-section img{
     width:100%;
+    max-width:300px;
+    height:auto;
+    object-fit:contain;
     border-radius:20px;
-    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
 }
-.image-section p{
-    font-size:17px;
-    line-height:1.8;
+.image-text{
+    flex:1;
+}
+.image-text p{
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:16px;
 }
 
 /* BUTTON */
@@ -130,7 +138,11 @@ body{
         font-size:26px;
     }
     .image-section{
-        grid-template-columns:1fr;
+        flex-direction:column;
+        text-align:center;
+    }
+    .image-section img{
+        max-width:260px;
     }
 }
 </style>
@@ -142,7 +154,7 @@ body{
 
     <!-- HERO -->
     <div class="hero">
-        <img src="aaa.png" alt="Tambal Gigi">
+        <img src="o.png" alt="Tambal Gigi">
         <div class="hero-overlay">
             <h1>Tambal Gigi Aman & Profesional untuk Mengembalikan Fungsi Gigi</h1>
         </div>
@@ -152,49 +164,63 @@ body{
     <div class="content">
 
         <p class="intro">
-            <strong>Tambal Gigi (Kasus TTT)</strong> merupakan tindakan perawatan
-            untuk memperbaiki gigi berlubang atau rusak ringan sesuai
-            kewenangan Terapis Gigi dan Mulut.
-            Perawatan ini bertujuan mengembalikan fungsi gigi,
-            mencegah kerusakan lebih lanjut, serta menjaga kenyamanan pasien
-            saat mengunyah dan berbicara.
+            <strong>Tambal Gigi (Kasus TTT)</strong> adalah tindakan perawatan gigi
+            untuk memperbaiki gigi berlubang atau kerusakan ringan sesuai
+            kewenangan Terapis Gigi dan Mulut. Perawatan ini bertujuan untuk
+            menghentikan proses kerusakan gigi, melindungi jaringan gigi yang
+            masih sehat, serta mengembalikan fungsi gigi secara optimal.
         </p>
 
         <!-- INFO GRID -->
         <div class="info-grid">
             <div class="info-box">
                 <i class="fa-solid fa-tooth"></i>
-                <h3>Memperbaiki Gigi Berlubang</h3>
-                <p>Menutup lubang pada gigi untuk mencegah kerusakan yang lebih parah.</p>
+                <h3>Menutup Gigi Berlubang</h3>
+                <p>Mencegah lubang gigi semakin besar dan melindungi jaringan gigi.</p>
             </div>
 
             <div class="info-box">
                 <i class="fa-solid fa-shield-heart"></i>
                 <h3>Aman & Sesuai Prosedur</h3>
-                <p>Dilakukan sesuai standar pelayanan dan kewenangan kasus TTT.</p>
+                <p>Dilakukan sesuai standar pelayanan kesehatan dan kewenangan TTT.</p>
             </div>
 
             <div class="info-box">
                 <i class="fa-solid fa-smile-beam"></i>
-                <h3>Nyaman Digunakan</h3>
-                <p>Mengembalikan fungsi gigi agar nyaman saat makan dan berbicara.</p>
+                <h3>Nyaman & Fungsional</h3>
+                <p>Mengembalikan kenyamanan saat makan, berbicara, dan tersenyum.</p>
             </div>
         </div>
 
         <!-- IMAGE SECTION -->
-        <div class="image-section" style="max-width:800px;margin:40px auto;text-align:center;">
-            <img 
-                src="aaaa.png"
-                alt="Proses Tambal Gigi Profesional"
-                style="width:100%;height:auto;display:block;border-radius:15px;box-shadow:0 15px 30px rgba(0,0,0,0.25);">
-            
-            <p style="margin-top:20px;line-height:1.8;">
-                Di <strong>Berkah Dental</strong>, perawatan tambal gigi
-                dilakukan dengan bahan yang aman dan teknik yang tepat,
-                sehingga hasil tambalan kuat, rapi, dan nyaman.
-                Setiap tindakan dilakukan secara profesional
-                dengan memperhatikan kebersihan dan keselamatan pasien.
-            </p>
+        <div class="image-section">
+
+            <img src="zaaaa.png" alt="Proses Tambal Gigi Profesional">
+
+            <div class="image-text">
+                <p>
+                    Di <strong>Berkah Dental</strong>, perawatan tambal gigi
+                    dilakukan dengan bahan tambalan yang aman, berkualitas,
+                    dan sesuai dengan kondisi gigi pasien. Setiap proses
+                    dikerjakan dengan teknik yang tepat untuk memastikan
+                    hasil tambalan kuat dan tahan lama.
+                </p>
+
+                <p>
+                    Sebelum tindakan dilakukan, gigi akan dibersihkan terlebih
+                    dahulu untuk memastikan area yang ditambal bebas dari kotoran
+                    dan bakteri. Proses ini bertujuan agar tambalan dapat
+                    menempel dengan baik serta memberikan hasil yang maksimal.
+                </p>
+
+                <p>
+                    Setelah perawatan selesai, pasien akan diberikan edukasi
+                    mengenai perawatan gigi sehari-hari, pola makan yang baik,
+                    serta anjuran kontrol rutin agar kesehatan gigi tetap terjaga
+                    dan tambalan dapat berfungsi dengan optimal dalam jangka panjang.
+                </p>
+            </div>
+
         </div>
 
         <a href="index.html" class="btn">← Kembali ke Beranda</a>
@@ -204,3 +230,4 @@ body{
 
 </body>
 </html>
+ 

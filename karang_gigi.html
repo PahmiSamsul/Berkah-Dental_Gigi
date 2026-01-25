@@ -5,6 +5,9 @@
 <title>Pembersihan Karang Gigi | Berkah Dental</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <!-- ICON -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -44,7 +47,7 @@ body{
 .hero-overlay h1{
     color:#fff;
     font-size:36px;
-    max-width:600px;
+    max-width:650px;
     line-height:1.3;
 }
 
@@ -54,8 +57,8 @@ body{
 }
 .intro{
     font-size:18px;
-    line-height:1.8;
-    margin-bottom:40px;
+    line-height:1.9;
+    margin-bottom:50px;
 }
 
 /* INFO GRID */
@@ -63,7 +66,7 @@ body{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
-    margin-bottom:50px;
+    margin-bottom:60px;
 }
 .info-box{
     background:#f9f9f9;
@@ -73,8 +76,8 @@ body{
     transition:.3s;
 }
 .info-box:hover{
-    transform:translateY(-6px);
-    box-shadow:0 15px 35px rgba(0,0,0,.15);
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
 }
 .info-box i{
     font-size:40px;
@@ -83,29 +86,34 @@ body{
 }
 .info-box h3{
     margin-bottom:10px;
-    color:#333;
 }
 .info-box p{
     font-size:15px;
-    line-height:1.6;
+    line-height:1.7;
 }
 
-/* IMAGE SECTION */
+/* IMAGE + TEXT */
 .image-section{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:30px;
+    display:flex;
+    gap:35px;
     align-items:center;
-    margin-bottom:50px;
+    margin:60px auto;
 }
 .image-section img{
     width:100%;
+    max-width:300px;   /* GAMBAR LEBIH KECIL */
+    height:auto;
+    object-fit:contain;
     border-radius:20px;
-    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
 }
-.image-section p{
-    font-size:17px;
-    line-height:1.8;
+.image-text{
+    flex:1;
+}
+.image-text p{
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:16px;
 }
 
 /* BUTTON */
@@ -129,8 +137,12 @@ body{
     .hero-overlay h1{
         font-size:26px;
     }
+    .content{
+        padding:30px;
+    }
     .image-section{
-        grid-template-columns:1fr;
+        flex-direction:column;
+        text-align:center;
     }
 }
 </style>
@@ -152,10 +164,11 @@ body{
     <div class="content">
 
         <p class="intro">
-            <strong>Pembersihan Karang Gigi (Scaling)</strong> adalah perawatan penting
-            untuk menghilangkan plak dan karang gigi yang menumpuk di sela-sela gigi
-            dan garis gusi. Perawatan ini tidak hanya menjaga kesehatan gigi,
-            tetapi juga mencegah berbagai penyakit gusi.
+            <strong>Pembersihan Karang Gigi (Scaling)</strong> merupakan perawatan
+            penting untuk menjaga kesehatan gigi dan gusi. Karang gigi yang
+            menumpuk tidak dapat dibersihkan hanya dengan menyikat gigi biasa,
+            sehingga diperlukan perawatan profesional untuk mencegah
+            peradangan gusi, bau mulut, dan kerusakan jaringan penyangga gigi.
         </p>
 
         <!-- INFO GRID -->
@@ -163,7 +176,7 @@ body{
             <div class="info-box">
                 <i class="fa-solid fa-tooth"></i>
                 <h3>Menghilangkan Karang Gigi</h3>
-                <p>Membersihkan karang yang tidak bisa dihilangkan hanya dengan menyikat gigi.</p>
+                <p>Membersihkan karang gigi membandel di sela gigi dan garis gusi.</p>
             </div>
 
             <div class="info-box">
@@ -174,27 +187,44 @@ body{
 
             <div class="info-box">
                 <i class="fa-solid fa-face-smile"></i>
-                <h3>Senyum Lebih Bersih</h3>
-                <p>Membuat gigi tampak lebih bersih, segar, dan cerah.</p>
+                <h3>Senyum Lebih Percaya Diri</h3>
+                <p>Membuat gigi tampak lebih bersih, segar, dan sehat.</p>
             </div>
         </div>
 
-        <div class="image-section" style="max-width:800px;margin:40px auto;text-align:center;">
-    <img 
-        src="pp.png"
-        alt="Perawatan Scaling Gigi Profesional"
-        style="width:100%;height:auto;display:block;border-radius:15px;box-shadow:0 15px 30px rgba(0,0,0,0.25);">
-    
-    <p style="margin-top:20px;line-height:1.8;">
-        Di <strong>Berkah Dental</strong>, perawatan scaling dilakukan oleh
-        terapis gigi profesional dengan alat modern dan steril.
-        Prosesnya aman, nyaman, dan disesuaikan dengan kondisi pasien,
-        sehingga memberikan hasil maksimal tanpa rasa khawatir.
-    </p>
-</div>
+        <!-- IMAGE + TEXT -->
+        <div class="image-section">
 
+            <img src="zaa.png" alt="Perawatan Scaling Gigi">
 
+            <div class="image-text">
+                <p>
+                    Di <strong>Berkah Dental</strong>, perawatan pembersihan
+                    karang gigi dilakukan oleh terapis gigi yang berpengalaman
+                    dengan menggunakan alat modern dan steril. Setiap pasien
+                    akan diperiksa terlebih dahulu untuk menyesuaikan teknik
+                    scaling dengan kondisi gigi dan gusi masing-masing.
+                </p>
 
+                <p>
+                    Proses scaling dilakukan secara hati-hati dan terkendali,
+                    sehingga tetap aman dan nyaman bagi pasien. Selama
+                    tindakan, terapis gigi akan memberikan penjelasan agar
+                    pasien merasa lebih tenang dan memahami setiap tahapan
+                    perawatan yang dilakukan.
+                </p>
+
+                <p>
+                    Setelah perawatan, pasien juga akan mendapatkan edukasi
+                    mengenai cara menjaga kebersihan gigi dan gusi agar
+                    pembentukan karang gigi dapat diminimalkan. Dengan
+                    perawatan rutin dan kebiasaan menjaga kebersihan mulut,
+                    kesehatan gigi dapat terjaga lebih optimal dalam jangka
+                    panjang.
+                </p>
+            </div>
+
+        </div>
 
         <a href="index.html" class="btn">← Kembali ke Beranda</a>
 
